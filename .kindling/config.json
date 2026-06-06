@@ -1,0 +1,17 @@
+{
+  "llm": {
+    "defaultTransport": "noctx",
+    "models": {
+      "noctx": {
+        "default": "openrouter/moonshotai/kimi-k2.6"
+      }
+    }
+  },
+  "subharness": {
+    "type": "noctx",
+    "model": "openrouter/moonshotai/kimi-k2.6",
+    "thinkingLevel": "off",
+    "tools": ["read", "bash", "edit", "write", "grep", "find", "ls"],
+    "maxWorklogChars": 24000
+  }
+}

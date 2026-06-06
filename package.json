@@ -1,0 +1,9 @@
+{
+  "name": "kindling-verify-test",
+  "version": "1.0.0",
+  "description": "Test repo for kindling verify",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000"
+  }
+}
